@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Architecture - Elite Corporate Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .studio-hero { padding: 180px 8% 100px; background: var(--bg-light); border-bottom: 1px solid var(--border-color); }
+        .studio-hero h2 { font-size: 4rem; text-transform: uppercase; font-weight: 800; margin-bottom: 30px; line-height: 1; letter-spacing: -2px; }
+        .tagline { color: var(--accent-red); font-weight: 800; text-transform: uppercase; letter-spacing: 3px; font-size: 0.8rem; margin-bottom: 20px; display: block; }
+        
+        .studio-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: flex-start; }
+        .studio-image { position: relative; }
+        .studio-image img { width: 100%; height: auto; border: 1px solid var(--border-color); }
+        .studio-image::after { content: "EST. 2019"; position: absolute; bottom: -20px; right: -20px; background: var(--accent-red); color: #fff; padding: 15px 30px; font-weight: 800; font-size: 12px; letter-spacing: 2px; }
+
+        .laboratory-section { padding: 100px 8%; background: #000; color: #fff; }
+        .lab-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 60px; }
+        .lab-card { padding: 40px; border: 1px solid #222; transition: 0.4s; }
+        .lab-card:hover { border-color: var(--accent-red); background: #0a0a0a; }
+        .lab-card i { font-size: 2.5rem; color: var(--accent-red); margin-bottom: 25px; }
+        .lab-card h3 { font-size: 1.25rem; text-transform: uppercase; margin-bottom: 15px; letter-spacing: 1px; }
+        .lab-card p { color: #666; font-size: 0.85rem; line-height: 1.6; }
+
+        .team-profile { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin-top: 50px; }
+        .profile-card { background: var(--bg-white); border: 1px solid var(--border-color); padding: 40px; display: flex; gap: 25px; align-items: center; }
+        .profile-img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 4px solid var(--bg-light); }
+        
+        .timeline { margin-top: 60px; border-left: 2px solid var(--border-color); padding-left: 40px; }
+        .timeline-item { position: relative; margin-bottom: 50px; }
+        .timeline-item::before { content: ""; position: absolute; left: -49px; top: 5px; width: 16px; height: 16px; background: #fff; border: 4px solid var(--accent-red); border-radius: 50%; }
+        .timeline-year { font-weight: 800; font-size: 1.5rem; color: var(--accent-red); margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">My<span>Photography</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html" class="active">Studio</a></li>
+            <li><a href="contact.html">Book Now</a></li>
+        </ul>
+        <div class="auth-buttons">
+            <a href="login.html" class="btn btn-outline" style="border: 1px solid var(--border-color); padding: 0.5rem 1.2rem; margin-right: 10px;">Login</a>
+            <a href="signup.html" class="btn btn-primary" style="padding: 0.5rem 1.2rem;">Sign Up</a>
+        </div>
+    </nav>
+
+    <header class="studio-hero">
+        <div class="studio-grid reveal">
+            <div>
+                <span class="tagline">Behind the Cinema</span>
+                <h2>Studio Architecture</h2>
+                <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 40px; line-height: 1.8;">We define the intersection of cinematic tradition and modern digital fidelity. Our studio is not just a workspace; it is a high-performance laboratory where light is sculpted into timeless narrative.</p>
+                <div style="display: flex; gap: 40px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+                    <div><h4 style="font-size: 2rem; font-weight: 800;">12.8k</h4><p style="font-size: 11px; text-transform: uppercase; color: var(--text-muted);">Frames Delivered</p></div>
+                    <div><h4 style="font-size: 2rem; font-weight: 800;">5.0</h4><p style="font-size: 11px; text-transform: uppercase; color: var(--text-muted);">Verified Trust</p></div>
+                </div>
+            </div>
+            <div class="studio-image">
+                <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=800" alt="Camera Lens Detail">
+            </div>
+        </div>
+    </header>
+
+
+
+    <!-- Global Connect Module -->
+    <section style="background: var(--bg-light); border-top: 1px solid var(--border-color);">
+        <div class="studio-grid reveal">
+            <div>
+                <span class="tagline">Direct Link</span>
+                <h2 style="font-size: 2.5rem; margin-bottom: 30px;">Studio Headquarters</h2>
+                <div style="display: flex; flex-direction: column; gap: 25px;">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <i class="fas fa-map-marker-alt" style="color: var(--accent-red); font-size: 1.5rem;"></i>
+                        <div>
+                            <h4 style="font-size: 11px; text-transform: uppercase; color: var(--text-muted);">Main Office</h4>
+                            <p style="font-weight: 700;">Plot 12, Photography Street, Chennai, Tamil Nadu</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <i class="fas fa-envelope" style="color: var(--accent-red); font-size: 1.5rem;"></i>
+                        <div>
+                            <h4 style="font-size: 11px; text-transform: uppercase; color: var(--text-muted);">Email Protocol</h4>
+                            <p style="font-weight: 700;">myphotography@gmail.com</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <i class="fas fa-phone" style="color: var(--accent-red); font-size: 1.5rem;"></i>
+                        <div>
+                            <h4 style="font-size: 11px; text-transform: uppercase; color: var(--text-muted);">Studio Hotline</h4>
+                            <p style="font-weight: 700;">+91 98765 43210</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="background: #fff; border: 1px solid var(--border-color); padding: 40px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+                <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 20px;">Social Distribution</h3>
+                <p style="color: var(--text-muted); font-size: 13px; margin-bottom: 30px;">Follow our daily digital production flow and latest exhibition updates across all global social channels.</p>
+                <div style="display: flex; gap: 20px;">
+                    <a href="#" class="btn btn-outline" style="border-radius: 50%; width: 50px; height: 50px; padding: 0;"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="btn btn-outline" style="border-radius: 50%; width: 50px; height: 50px; padding: 0;"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="btn btn-outline" style="border-radius: 50%; width: 50px; height: 50px; padding: 0;"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container reveal">
+            <div class="footer-col" style="grid-column: span 1.5;">
+                <h2 class="logo" style="color: #fff; margin-bottom: 25px;">My<span>Photography</span></h2>
+                <p style="color: #666; font-size: 0.85rem; line-height: 1.8;">The definitive standard for professional digital production and studio management. Architected for the 2024 academic year exemplifying elite technical skill.</p>
+            </div>
+            <div class="footer-col">
+                <h3>System Navigation</h3>
+                <div class="footer-links">
+                    <a href="index.html">Home Interface</a>
+                    <a href="gallery.html">Exhibition Grid</a>
+                    <a href="about.html">Studio Protocol</a>
+                    <a href="contact.html">Secure Channel</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Global Connect</h3>
+                <div class="footer-links">
+                    <a href="login.html">Client Portal</a>
+                    <a href="signup.html">Join Collective</a>
+                    <a href="dashboard.html">Bento Hub</a>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 60px; padding-top: 40px; border-top: 1px solid #222; color: #444; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px;">
+            &copy; 2026 The Collective Studio. All Academic Protocols Observed.
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if(window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+
+        const observerOptions = { threshold: 0.15 };
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Booking - Elite Corporate Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .booking-hero { padding: 180px 8% 80px; background: var(--bg-light); border-bottom: 1px solid var(--border-color); text-align: center; }
+        .booking-hero h2 { font-size: 3.5rem; text-transform: uppercase; font-weight: 800; letter-spacing: 2px; margin-bottom: 20px; }
+        .booking-hero p { color: var(--text-muted); max-width: 600px; margin: 0 auto; font-size: 0.9rem; line-height: 1.8; }
+
+        .submission-matrix { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; padding: 80px 8%; align-items: flex-start; }
+        
+        .booking-form-card { background: #fff; border: 1px solid var(--border-color); padding: 50px; box-shadow: var(--shadow-pro); }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px; }
+        .form-group { display: flex; flex-direction: column; gap: 8px; margin-bottom: 25px; }
+        .form-group label { font-size: 0.65rem; font-weight: 800; text-transform: uppercase; color: var(--accent-red); letter-spacing: 1px; }
+        .form-group input, .form-group select, .form-group textarea { padding: 15px; border: 1px solid var(--border-color); border-radius: 4px; font-size: 0.9rem; outline: none; transition: 0.3s; font-family: inherit; }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--accent-red); }
+
+        .info-panel { background: var(--primary-black); color: #fff; padding: 50px; border-radius: 4px; }
+        .status-badge { display: inline-block; padding: 10px 20px; background: rgba(34, 197, 94, 0.1); color: #22c55e; border: 1px solid #22c55e; border-radius: 100px; font-size: 11px; font-weight: 800; letter-spacing: 1px; margin-bottom: 30px; }
+        .info-item { display: flex; gap: 20px; align-items: center; margin-bottom: 40px; }
+        .info-item i { font-size: 1.5rem; color: var(--accent-red); }
+        .info-item h4 { font-size: 0.7rem; text-transform: uppercase; color: #666; margin-bottom: 5px; }
+        .info-item p { font-size: 1rem; font-weight: 700; color: #fff; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">My<span>Photography</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">Studio</a></li>
+            <li><a href="contact.html" class="active">Book Now</a></li>
+        </ul>
+        <div class="auth-buttons">
+            <a href="login.html" class="btn btn-outline" style="border: 1px solid var(--border-color); padding: 0.5rem 1.2rem; margin-right: 10px;">Login</a>
+            <a href="signup.html" class="btn btn-primary" style="padding: 0.5rem 1.2rem;">Sign Up</a>
+        </div>
+    </nav>
+
+    <header class="booking-hero reveal">
+        <p style="color: var(--accent-red); font-weight: 800; text-transform: uppercase; letter-spacing: 3px; font-size: 0.8rem; margin-bottom: 15px;">Secure Channel</p>
+        <h2>The Booking Application</h2>
+        <p>Our studio operates on a tiered discovery model. Please submit your project brief below for technical analysis and availability validation.</p>
+    </header>
+
+    <section class="submission-matrix">
+        <div class="booking-form-card reveal">
+            <h3 style="font-size: 1.5rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 40px; padding-bottom: 20px; border-bottom: 3px solid var(--accent-red); display: inline-block;">Project Intel</h3>
+            <form id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Johnathan Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email ID</label>
+                        <input type="email" placeholder="john@studio.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Session Type</label>
+                        <select required>
+                            <option value="">-- Choose Category --</option>
+                            <option>Wedding Cinema</option>
+                            <option>Editorial Fashion</option>
+                            <option>Commercial Product</option>
+                            <option>Studio Portrait</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Proposed Date</label>
+                        <input type="date" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>The Creative Brief</label>
+                    <textarea rows="5" placeholder="Outline your visual goals, location, and stylistic requirements..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 20px; font-size: 0.8rem;">Submit Session Application</button>
+            </form>
+        </div>
+
+        <aside class="info-panel reveal">
+            <div class="status-badge">LIVE STATUS: BOOKING OPEN</div>
+            <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 30px;">Direct Assistance</h3>
+            
+            <div class="info-item">
+                <i class="fas fa-headset"></i>
+                <div><h4>Support Line</h4><p>+91 98765 43210</p></div>
+            </div>
+            
+            <div class="info-item">
+                <i class="fas fa-paper-plane"></i>
+                <div><h4>Studio Email</h4><p>myphotography@gmail.com</p></div>
+            </div>
+
+            <div class="info-item" style="border-top: 1px solid #222; padding-top: 40px; margin-top: 40px;">
+                <div>
+                    <h4 style="color: var(--accent-red);">Executive Turnaround</h4>
+                    <p style="font-size: 0.85rem; font-weight: 400; color: #666; margin-top: 10px;">Our lead coordinator Alex Smith will analyze your creative brief and provide a technical response within 24 working hours.</p>
+                </div>
+            </div>
+        </aside>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container reveal">
+            <div class="footer-col" style="grid-column: span 1.5;">
+                <h2 class="logo" style="color: #fff; margin-bottom: 25px;">My<span>Photography</span></h2>
+                <p style="color: #666; font-size: 0.85rem; line-height: 1.8;">The definitive standard for professional digital production and studio management. Architected for the 2024 academic year exemplifying elite technical skill.</p>
+            </div>
+            <div class="footer-col">
+                <h3>System Navigation</h3>
+                <div class="footer-links">
+                    <a href="index.html">Home Interface</a>
+                    <a href="gallery.html">Exhibition Grid</a>
+                    <a href="about.html">Studio Protocol</a>
+                    <a href="contact.html">Secure Channel</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Global Connect</h3>
+                <div class="footer-links">
+                    <a href="login.html">Client Portal</a>
+                    <a href="signup.html">Join Collective</a>
+                    <a href="dashboard.html">Bento Hub</a>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 60px; padding-top: 40px; border-top: 1px solid #222; color: #444; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px;">
+            &copy; 2026 The Collective Studio. All Academic Protocols Observed.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("Application Logged. Our Studio Director will respond shortly via secure email.");
+            this.reset();
+        });
+
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if(window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+
+        const observerOptions = { threshold: 0.15 };
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>

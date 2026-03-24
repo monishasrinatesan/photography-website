@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    /* Elite Corporate Professional Palette */
+    --primary-black: #000000;
+    --accent-red: #d40026; /* Classical Professional Red */
+    --bg-white: #ffffff;
+    --bg-light: #f8f9fa;
+    --text-main: #1a1a1a;
+    --text-muted: #666666;
+    --border-color: #e5e5e5;
+    
+    --shadow-pro: 0 4px 20px rgba(0,0,0,0.06);
+    --shadow-hover: 0 10px 40px rgba(0,0,0,0.1);
+    --radius-pro: 8px;
+    --transition: all 0.3s ease;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    background: var(--bg-white);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Professional Navbar - Executive Fixed */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 8%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.98);
+    border-bottom: 1px solid var(--border-color);
+    transition: var(--transition);
+}
+
+.navbar.scrolled {
+    padding: 1rem 8%;
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.logo { 
+    font-size: 1.25rem; 
+    text-decoration: none; 
+    color: var(--primary-black); 
+    font-weight: 800; 
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+}
+.logo span { color: var(--accent-red); }
+
+.nav-links { display: flex; list-style: none; gap: 2.5rem; align-items: center; }
+.nav-links li a { color: var(--text-main); text-decoration: none; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; transition: 0.2s; }
+.nav-links li a:hover, .nav-links li a.active { color: var(--accent-red); }
+
+/* Buttons - Sharp Studio Finish */
+.btn {
+    padding: 0.75rem 2rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: var(--radius-pro);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition);
+    border: none;
+}
+
+.btn-primary { background: var(--accent-red); color: #fff; }
+.btn-primary:hover { opacity: 0.9; transform: translateY(-2px); }
+
+.btn-outline { background: transparent; border: 2px solid var(--primary-black); color: var(--primary-black); }
+.btn-outline:hover { background: var(--primary-black); color: #fff; }
+
+/* Hero - High-End Studio Full Image */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    color: #fff;
+    text-align: center;
+    justify-content: center;
+    transition: 0.8s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+.hero-content { max-width: 900px; }
+.hero-content h2 { font-size: 4.5rem; font-weight: 800; margin-bottom: 1.5rem; line-height: 1.1; }
+.hero-content p { font-size: 1.1rem; opacity: 0.9; margin-bottom: 3rem; font-weight: 400; max-width: 600px; margin-left: auto; margin-right: auto; }
+
+/* The Pro Booking Hub */
+.booking-bar {
+    background: #fff;
+    padding: 2rem;
+    border-radius: var(--radius-pro);
+    display: flex;
+    gap: 1rem;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+    margin-top: -60px;
+    width: 84%;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    z-index: 10;
+}
+
+.booking-field { flex: 1; text-align: left; border-right: 1px solid var(--border-color); padding-right: 1.5rem; }
+.booking-field:last-of-type { border-right: none; }
+.booking-field label { display: block; font-size: 0.65rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; margin-bottom: 0.5rem; }
+.booking-field select, .booking-field input { width: 100%; border: none; font-size: 0.9rem; font-weight: 600; outline: none; background: transparent; color: var(--text-main); }
+
+/* Section Standard */
+section { padding: 80px 8%; border-bottom: 1px solid var(--border-color); }
+.section-title { font-size: 2rem; text-transform: uppercase; letter-spacing: 2px; text-align: center; margin-bottom: 60px; font-weight: 800; }
+
+/* Pricing Grid - High Contrast */
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.pricing-card {
+    background: #fff;
+    padding: 50px 30px;
+    border: 1px solid var(--border-color);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.pricing-card:hover { border-color: var(--accent-red); box-shadow: var(--shadow-pro); }
+.pricing-card.feat { border-color: var(--accent-red); border-width: 2px; position: relative; }
+.pricing-card .price { font-size: 3rem; font-weight: 800; margin-bottom: 2rem; }
+.pricing-card .price span { font-size: 0.9rem; color: var(--text-muted); font-weight: 400; }
+
+.pricing-features { list-style: none; margin-bottom: 3rem; text-align: left; }
+.pricing-features li { font-size: 0.85rem; padding: 10px 0; border-bottom: 1px solid var(--border-light); color: var(--text-muted); display: flex; align-items: center; gap: 10px; }
+.pricing-features li i { color: var(--accent-red); }
+
+/* Grid Gallery */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 15px;
+}
+
+.gallery-item {
+    aspect-ratio: 1;
+    overflow: hidden;
+    position: relative;
+    background: #000;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.85;
+    transition: 0.5s ease;
+}
+
+.gallery-item:hover img { transform: scale(1.05); opacity: 1; }
+
+/* Footer */
+.footer { padding: 100px 8% 40px; background: #000; color: #fff; }
+.footer-container { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 60px; }
+.footer h3 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 30px; color: var(--accent-red); }
+.footer-links a { display: block; color: #999; text-decoration: none; margin-bottom: 12px; font-size: 0.85rem; transition: 0.2s; }
+.footer-links a:hover { color: #fff; }
+
+@media (max-width: 1000px) {
+    .hero-content h2 { font-size: 2.5rem; }
+    .booking-bar { flex-direction: column; width: 100%; gap: 20px; text-align: center; padding: 2rem; }
+    .booking-field { border-right: none; padding-right: 0; padding-bottom: 10px; border-bottom: 1px solid var(--border-color); }
+    .packages-grid { grid-template-columns: 1fr; }
+}
+
+.reveal { opacity: 0; transform: translateY(20px); transition: 0.6s ease; }
+.reveal.active { opacity: 1; transform: translateY(0); }
